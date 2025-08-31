@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dialogflow Chatbot</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    /* Custom styling for Dialogflow Messenger */
+    df-messenger {
+      --df-messenger-bot-message: #e0f7fa;
+      --df-messenger-button-titlebar-color: #4CAF50;
+      --df-messenger-chat-background-color: #ffffff;
+      --df-messenger-font-color: #000000;
+      --df-messenger-send-icon: #4CAF50;
+      --df-messenger-user-message: #c8e6c9;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💬 Jharkhand Travel Assistant</h1>
+
+  <!-- Dialogflow Messenger -->
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="Jharkhand_Travel_Assistant"
+  agent-id="2a15634b-6bb1-4013-8ee2-168ff5a047b1"
+  language-code="en"
+></df-messenger>
+</body>
+</html>
